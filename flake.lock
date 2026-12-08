@@ -5,11 +5,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796239108,
-        "narHash": "sha256-oD1WqRLKnujcKzPgFcrR1cgy2Xwc0PXbxg6DqJpxU40=",
+        "lastModified": 1796766625,
+        "narHash": "sha256-wN4O+5NL2W2Ww5nK9RyGHHp21BT2TV4iBzZsiJqxE+c=",
         "owner": "mbrea-c",
         "repo": "fibrous.nvim",
-        "rev": "498444adfd5b7f10730530606ee3169140599029",
+        "rev": "d5de9d693d2f963dd6dfa8f7883475bbc3a63a21",
         "type": "github"
       },
       "original": {
